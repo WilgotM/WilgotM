@@ -1,16 +1,18 @@
-## Hi there 👋
+### 👋 Hej, jag är Wilgot Magnusson!
 
-<!--
-**WilgotM/WilgotM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Jag är en utvecklare från Sverige 🇸🇪 som gillar att bygga intressanta och ibland lite udda projekt. Min primära stack inkluderar **TypeScript** och **Kotlin**.
 
-Here are some ideas to get you started:
+### 💻 Teknologier & Verktyg
+- **Språk:** TypeScript, Kotlin, HTML/CSS
+- **Plattformar/Frameworks:** Android, React, Node.js
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Några av mina Projekt
+- **[weird-volume-sliders](https://github.com/WilgotM/weird-volume-sliders)**: Riktigt systemvolym-stöd för macOS och Windows, fast applicerat på medvetet svåranvända volymreglage. 🎚️
+- **[MyDots](https://github.com/WilgotM/MyDots)**: Håll koll på batteristatusen för dina trådlösa hörlurar/högtalare direkt i Android. 🎧
+- **[Just-Football](https://github.com/WilgotM/Just-Football)**: Ett fotbollsprojekt i TypeScript jag skissat lite på. *(WIP - inte riktigt färdigt än!)* ⚽
+
+### 📫 Kontakt
+- Mejla mig: [wilgot10@yahoo.com](mailto:wilgot10@yahoo.com)
+
+---
+*Gillar att testa nya ramverk, bygga små appar och lära mig mer!*
